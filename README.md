@@ -4,7 +4,12 @@
 
 \<p align="center">   A simulated network infrastructure for a modern gaming centre, designed to connect gaming systems, administrative workstations, wireless devices, and shared network resources. \</p>
 
+### A Cisco Packet Tracer Network Design & Web Integration Project
+
+\<p align="center">   A simulated network infrastructure for a modern gaming centre, designed to connect gaming systems, administrative workstations, wireless devices, and shared network resources. \</p>
+
 \<p align="center">   \<img src="[https://img.shields.io/badge/Cisco-Packet%20Tracer-049FD9?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Cisco-Packet%20Tracer-049FD9?style=for-the-badge\&logo=cisco\&logoColor=white)" alt="Cisco Packet Tracer">   \<img src="[https://img.shields.io/badge/Project-Computer%20Networking-2563EB?style=for-the-badge](https://img.shields.io/badge/Project-Computer%20Networking-2563EB?style=for-the-badge)" alt="Computer Networking">   \<img src="[https://img.shields.io/badge/Network-Wired%20%26%20Wireless-16A085?style=for-the-badge](https://img.shields.io/badge/Network-Wired%20%26%20Wireless-16A085?style=for-the-badge)" alt="Wired and Wireless">   \<img src="[https://img.shields.io/badge/Website-HTML-orange?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/Website-HTML-orange?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML"> \</p>
+
 
 ---
 
@@ -73,11 +78,11 @@ The network infrastructure is organized around two main sections connected throu
 
 ### Network Topology
 
-The following diagram represents the overall network design.
+<!-- Add your topology screenshot here -->
 
-\<!-- Add your topology screenshot here -->
-
-\<p align="center">   \<img src="network.png" alt="Gaming Centre Network Topology" width="100%"> \</p>
+<p align="center">
+  <img src="network.png" alt="Gaming Centre Network Topology" width="100%">
+</p>
 
 ---
 
@@ -140,12 +145,7 @@ The website source code is provided separately so that developers and students c
 
 Watch the recorded demonstration to explore the network topology, connected devices, and project implementation.
 
-
-<p align="center">
-  <a href="topology.mp4">
-    ▶️ Watch the Gaming Centre Network Demonstration
-  </a>
-</p>
+[▶️ Watch the Gaming Centre Network Demonstration](https://github.com/Azka786-ui/Gaming-Network-Architecture/blob/main/topology.mp4)
 
 
 
