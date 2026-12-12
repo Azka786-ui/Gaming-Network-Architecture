@@ -2,7 +2,7 @@
 
 ### A Cisco Packet Tracer Network Design & Web Integration Project
 
-\<p align="center">   A simulated network infrastructure for a modern gaming centre, designed to connect gaming systems, administrative workstations, wireless devices, and shared network resources. \</p>
+<p align="center">   A simulated network infrastructure for a modern gaming centre, designed to connect gaming systems, administrative workstations, wireless devices, and shared network resources. </p>
 
 
 
@@ -98,6 +98,32 @@ The project includes the following networking devices and endpoints:
 | Server                | Represents a centralized network resource.                    |
 
 ---
+## Gaming Centre Website
+
+<h2 align="center">🌐 Hosted Gaming Centre Website</h2>
+
+<p align="center">
+  The Gaming Centre website is hosted on the internal network server
+  and can be accessed through the local domain.
+</p>
+
+<p align="center">
+  <b>Website URL:</b>
+  <a href="http://gaming.local">http://gaming.local</a>
+</p>
+
+<p align="center">
+  <img src="gameverse.png"
+       alt="GameVerse Website Hosted on Server"
+       width="850">
+</p>
+
+<p align="center">
+  <i>GameVerse website running on Cisco Packet Tracer Server0.</i>
+</p>
+
+---
+
 
 ## ✨ Key Features
 
