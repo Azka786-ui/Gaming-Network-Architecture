@@ -4,11 +4,6 @@
 
 \<p align="center">   A simulated network infrastructure for a modern gaming centre, designed to connect gaming systems, administrative workstations, wireless devices, and shared network resources. \</p>
 
-### A Cisco Packet Tracer Network Design & Web Integration Project
-
-\<p align="center">   A simulated network infrastructure for a modern gaming centre, designed to connect gaming systems, administrative workstations, wireless devices, and shared network resources. \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Cisco-Packet%20Tracer-049FD9?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Cisco-Packet%20Tracer-049FD9?style=for-the-badge\&logo=cisco\&logoColor=white)" alt="Cisco Packet Tracer">   \<img src="[https://img.shields.io/badge/Project-Computer%20Networking-2563EB?style=for-the-badge](https://img.shields.io/badge/Project-Computer%20Networking-2563EB?style=for-the-badge)" alt="Computer Networking">   \<img src="[https://img.shields.io/badge/Network-Wired%20%26%20Wireless-16A085?style=for-the-badge](https://img.shields.io/badge/Network-Wired%20%26%20Wireless-16A085?style=for-the-badge)" alt="Wired and Wireless">   \<img src="[https://img.shields.io/badge/Website-HTML-orange?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/Website-HTML-orange?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML"> \</p>
 
 
 ---
@@ -143,9 +138,9 @@ The website source code is provided separately so that developers and students c
 
 ## 🎥 Project Demonstration
 
-Watch the recorded demonstration to explore the network topology, connected devices, and project implementation.
+Watch or download the recorded demonstration to explore the network topology, connected devices, and project implementation.
 
-[▶️ Watch the Gaming Centre Network Demonstration](https://github.com/Azka786-ui/Gaming-Network-Architecture/blob/main/topology.mp4)
+[▶️ Watch / Download Gaming Centre Network Demonstration](https://media.githubusercontent.com/media/Azka786-ui/Gaming-Network-Architecture/refs/heads/main/topology.mp4)
 
 
 
@@ -248,6 +243,6 @@ Feel free to explore the project files, study the network design, and use the pr
 
 ---
 
-\<p align="center">
-&#x20; \<b>Designed with curiosity. Built for learning. Connected through networking. 🎮\</b>
-\</p>
+<p align="center">
+  <b>Designed with curiosity. Built for learning. Connected through networking. 🎮</b>
+</p>
